@@ -1,0 +1,12 @@
+TSG 0.3.7 - TSG Mat workflow update
+
+- Reliable material assignment in Edit Mode via BMesh.
+  * Existing material slots: assign to selected faces only.
+  * No material slots: add material and assign it to the entire edit mesh.
+- Added Clear Materials for selected mesh objects.
+- Popup hotkeys are captured directly from keyboard in Add-on Preferences.
+- Added TSG Mat Quick Popup (default Shift+Alt+M).
+  * Uses the same active tag filter as the full TSG Mat UI/popup.
+  * One click on a material immediately assigns it.
+  * Includes Clear Materials.
+- Reduced Cycles preview lighting (World / Key / Fill).

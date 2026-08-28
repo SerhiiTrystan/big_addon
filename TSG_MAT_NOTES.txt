@@ -1,0 +1,17 @@
+TSG Mat 0.3.1
+
+Structure:
+  tsg_mat/__init__.py   - module registration
+  tsg_mat/properties.py - Scene properties
+  tsg_mat/operators.py  - material/tag/cleanup/render operators
+  tsg_mat/ui.py         - N-panel sections + popup
+  tsg_mat/preview.py    - Cycles preview renderer/cache/timer
+  tsg_mat/utils.py      - cache, UUID, hashes, filters and selection helpers
+  tsg_mat/keymaps.py    - TSG Mat popup keymap
+
+N-panel category: TSG Mat
+Sections: Materials, Tags & Filters, Actions & Cleanup, Preview Cache.
+
+Hotkeys are configurable in Add-on Preferences:
+  TSG popup default: Shift+Q
+  TSG Mat popup default: Shift+M

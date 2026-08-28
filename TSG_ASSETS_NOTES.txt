@@ -1,0 +1,12 @@
+TSG Assets integration - 0.3.3
+
+- Separate N-panel tab: TSG Assets
+- Native Blender Asset Library storage
+- Asset types: Object / Assembly / Decal / Material
+- Two-axis classification: TSG type + Set/Catalog
+- Pie menu with configurable hotkey in TSG Add-on Preferences
+- Default pie hotkey: Shift + A
+- Pie chooses asset type and opens compact Add Asset popup
+
+Planned next: preview-based visual pie/browser, catalog/type searching, placement preview,
+dependency controls and material deduplication.

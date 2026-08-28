@@ -1,0 +1,15 @@
+TSG Vertex Color - 0.3.17
+
+Added persistent Saved ID Colors presets:
+- Save current ID color as a named preset.
+- Presets are stored globally in Blender user config (TSG/vertex_color/color_presets.json).
+- Selecting a preset restores its remembered color.
+- Double-click preset name to rename it.
+- Small color swatch is shown at the left of every preset.
+- Add / Fill Selected assigns the active preset color to selected mesh objects.
+- Select Objects finds all objects matching the active color.
+- Update Saved Color replaces the selected preset's stored color with the current working color.
+- Presets can be added and deleted from the N-panel or popup.
+
+Existing quick attributes remain available:
+colorSet1, decal, ao, decal2.
